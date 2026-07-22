@@ -27,6 +27,6 @@ Desenvolvedor Back-End focado na construção de APIs robustas, arquiteturas em 
 
 ---
 
-### 📫 Contato
-[![LinkedIn](www.linkedin.com/in/carlos-eduardo-seixas-de-oliveira-3937923a1)
-[![Email](cadu01081@gmail.com)
+### 📫 Contacto
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-eduardo-seixas-de-oliveira-3937923a1)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cadu01081@gmail.com)
