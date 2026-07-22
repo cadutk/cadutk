@@ -23,7 +23,7 @@ Desenvolvedor Back-End focado na construção de APIs robustas, arquiteturas em 
 ### 🚀 Sobre Mim
 * 🔭 Desenvolvendo soluções resilientes com **Java (Spring Boot)** e **Go**.
 * 🗄️ Focado em modelagem de dados SQL, APIs RESTful e arquiteturas Cloud-Native.
-* ⚡ Apaixonado por boas práticas de código, performance e escalabilidade.
+
 
 ---
 
