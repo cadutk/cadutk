@@ -1,32 +1,41 @@
-# Olá, eu sou o Cadu 👋
+# Cadu
 
-Desenvolvedor Back-End focado na construção de APIs robustas, arquiteturas em nuvem e microsserviços de alta performance.
+<div align="center">
 
----
+### Cadu | Back-End Developer
 
-### 🛠️ Tecnologias & Ferramentas
+Desenvolvedor Back-End · Brasil
 
-#### Back-End & Banco de Dados
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+[GitHub](https://github.com/cadutk) · [LinkedIn](https://www.linkedin.com/in/carlos-eduardo-seixas-de-oliveira-3937923a1/) · [Repositórios](https://github.com/cadutk?tab=repositories)
 
-#### Nuvem & DevOps
-![Cloud](https://img.shields.io/badge/Nuvem-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+</div>
 
 ---
 
-### 🚀 Sobre Mim
-* 🔭 Desenvolvendo soluções resilientes com **Java (Spring Boot)** e **Go**.
-* 🗄️ Focado em modelagem de dados SQL, APIs RESTful e arquiteturas Cloud-Native.
+## Stack
 
+- **Back-End:** Java, Spring Boot, Go, TypeScript, Node.js
+- **Dados:** PostgreSQL, SQL, Prisma
+- **Infra:** Docker, Docker Compose
+- **Ferramentas:** Git, GitHub, Maven
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,go,ts,nodejs,postgres,docker,git,github,maven" />
+
+</div>
 
 ---
 
-### 📫 Contacto
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-eduardo-seixas-de-oliveira-3937923a1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cadu01081@gmail.com)
+## Sobre Mim
+
+- Desenvolvendo aplicações Back-End e APIs RESTful.
+- Focado em modelagem de dados, arquitetura de software e desenvolvimento de sistemas.
+- Sempre buscando evoluir minhas habilidades em engenharia de software.
+
+---
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/carlos-eduardo-seixas-de-oliveira-3937923a1/) · [GitHub](https://github.com/cadutk)
+
