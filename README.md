@@ -46,9 +46,6 @@ API de matchmaking competitivo com autenticação JWT, sistema de filas, ranking
 
 API REST para gerenciamento de agendamentos, desenvolvida com Java e Spring Boot.
 
-**[Web Page](https://github.com/cadutk/Web-Page)**
-
-Projeto de desenvolvimento web utilizando Next.js.
 
 ---
 
